@@ -1,0 +1,162 @@
+<canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-badge">Desarrollo web · Páginas web · E-commerce</div>
+
+  <div class="hero-icon-wrap" aria-hidden="true">
+    <svg viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg-main">
+      <polyline points="4,10 13,40 26,20 39,40 48,10" stroke="var(--blue-primary)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="26" cy="20" r="7" fill="var(--blue-primary)"/>
+      <circle cx="26" cy="20" r="3.5" fill="white"/>
+      <circle cx="4"  cy="10" r="3" fill="var(--blue-primary)" opacity="0.5"/>
+      <circle cx="48" cy="10" r="3" fill="var(--blue-primary)" opacity="0.5"/>
+    </svg>
+  </div>
+
+  <div class="hero-wordmark-big">web<span>zio</span></div>
+
+  <h1 class="hero-tagline">Tu negocio merece una web que <span class="accent">trabaje por ti.</span></h1>
+
+  <div class="hero-actions">
+    <a class="btn-primary" href="#contacto">Quiero mi web <span class="arrow">→</span></a>
+    <a class="btn-ghost" href="#proyectos">Ver proyectos</a>
+  </div>
+
+  <div class="hero-stats">
+    <article class="stat-item">
+      <div class="stat-num">3<span>+</span></div>
+      <p class="stat-label">Proyectos entregados</p>
+    </article>
+    <article class="stat-item">
+      <div class="stat-num">100<span>%</span></div>
+      <p class="stat-label">Clientes satisfechos</p>
+    </article>
+    <article class="stat-item">
+      <div class="stat-num">48<span>h</span></div>
+      <p class="stat-label">Tiempo de respuesta</p>
+    </article>
+  </div>
+</section>
+
+<section id="servicios" class="section-padding">
+  <header class="section-header">
+    <span class="section-label">Lo que hacemos</span>
+    <h2 class="section-title">Soluciones web a tu medida</h2>
+    <p class="section-sub">Desde una landing page hasta una tienda online completa — construimos exactamente lo que tu negocio necesita.</p>
+  </header>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon-box">
+        <svg class="icon-svg" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <h3>Páginas web</h3>
+      <p>Landing pages y sitios corporativos diseñados para captar clientes y destacar entre la competencia.</p>
+      <div class="service-tags">
+        <span class="tag">HTML/CSS</span><span class="tag">React</span><span class="tag">Webflow</span>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-box">
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+      </div>
+      <h3>E-commerce</h3>
+      <p>Tiendas online listas para vender, con pasarela de pagos y gestión de inventario optimizada.</p>
+      <div class="service-tags">
+        <span class="tag">Shopify</span><span class="tag">WooCommerce</span><span class="tag">Stripe</span>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-box">
+        <svg class="icon-svg" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <h3>Desarrollo a medida</h3>
+      <p>Funcionalidades específicas e integraciones con APIs para automatizar procesos de tu negocio.</p>
+      <div class="service-tags">
+        <span class="tag">Node.js</span><span class="tag">APIs REST</span><span class="tag">SQL</span>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon-box">
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Mantenimiento</h3>
+      <p>Tu sitio siempre actualizado y seguro. Soporte continuo para evitar pérdidas por fallos técnicos.</p>
+      <div class="service-tags">
+        <span class="tag">Hosting</span><span class="tag">SSL</span><span class="tag">Updates</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="section-padding">
+  <header class="section-header">
+    <span class="section-label">Nuestro trabajo</span>
+    <h2 class="section-title">Proyectos recientes</h2>
+    <p class="section-sub">Cada proyecto es una solución única construida con atención al detalle.</p>
+  </header>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-thumb thumb-cyber">
+        <div class="browser-mockup">
+          <div class="browser-header">
+            <div class="browser-dots"><span class="d-red"></span><span class="d-yellow"></span><span class="d-green"></span></div>
+            <div class="browser-address-bar"></div>
+          </div>
+          <div class="browser-view">
+            <div class="skeleton-title"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line half"></div>
+          </div>
+        </div>
+        <div class="project-floating-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+      </div>
+      <div class="project-content">
+        <h3>Cybersecurity Portfolio</h3>
+        <div class="project-tech-stack">
+          <span class="tag-sm">React</span><span class="tag-sm">Vercel</span>
+        </div>
+        <a href="https://yormandiazcybersecuritydeveloper.vercel.app/" class="link-external" target="_blank" rel="noopener">
+          Explorar proyecto <span>↗</span>
+        </a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-thumb thumb-vidiam">
+        <div class="browser-mockup is-green">
+          <div class="browser-header">
+            <div class="browser-dots"><span class="d-red"></span><span class="d-yellow"></span><span class="d-green"></span></div>
+            <div class="browser-address-bar"></div>
+          </div>
+          <div class="browser-view">
+            <div class="skeleton-title green"></div>
+            <div class="skeleton-grid"><span></span><span></span></div>
+          </div>
+        </div>
+        <div class="project-floating-icon is-green">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </div>
+      </div>
+      <div class="project-content">
+        <h3>Vidiam Scanner App</h3>
+        <div class="project-tech-stack">
+          <span class="tag-sm">Next.js</span><span class="tag-sm">Security</span>
+        </div>
+        <a href="https://vidiam-scanner-x2vn.vercel.app/" class="link-external" target="_blank" rel="noopener">
+          Explorar proyecto <span>↗</span>
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <footer class="projects-cta">
+    <p>¿Listo para transformar tu presencia digital? <a href="#contacto" class="btn-text">Hablemos hoy →</a></p>
+  </footer>
+</section>
