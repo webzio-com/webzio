@@ -1,0 +1,12 @@
+Persona 2 (Líneas 65 a 350):
+
+Misión: Arquitectura CSS Core.
+
+Tareas: 
+
+Limpiar los estilos globales.
+
+Debes extraer los estilos inline que se usan en los proyectos 
+(mockups) y convertirlos en clases CSS reutilizables para que Persona 4 solo tenga que aplicarlas. 
+
+Unificar todas las variables de color del :root.
