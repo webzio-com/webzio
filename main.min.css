@@ -1,8 +1,8 @@
 <section id="servicios" class="section-padding">
   <div class="services-header">
     <p class="section-label">Especialidades</p>
-    <h2 class="section-title">Soluciones de Ingeniería Web de Alto Impacto</h2>
-    <p class="section-sub">No solo construimos sitios; diseñamos activos digitales de alto rendimiento orientados a la escalabilidad y la seguridad bancaria.</p>
+    <h2 class="section-title">Soluciones de Ingeniería de Alto Impacto</h2>
+    <p class="section-sub">Diseñamos infraestructuras digitales de alto rendimiento donde la velocidad, la seguridad y la escalabilidad no son opcionales, sino el estándar.</p>
   </div>
 
   <div class="services-grid">
@@ -11,16 +11,19 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       </div>
       <div class="service-content">
-        <h3>SaaS & Web Apps</h3>
-        <p>Desarrollo de ecosistemas digitales complejos con arquitecturas modulares. Nos especializamos en dashboards de control y gestión de datos masivos.</p>
-        <ul class="service-features">
-          <li><span>⚡</span> Infraestructura escalable en la nube</li>
-          <li><span>📊</span> Dashboards con analítica en tiempo real</li>
-          <li><span>🔐</span> Sistemas de autenticación multi-factor</li>
-          <li><span>🔄</span> Integración continua de APIs externas</li>
-        </ul>
+        <h3>SaaS & Web Applications</h3>
+        <p>Desarrollo de plataformas complejas con arquitecturas de microservicios. Optimizamos flujos de trabajo internos mediante dashboards inteligentes y automatización de procesos críticos.</p>
+        <div class="service-details">
+          <h4>Capacidades de Ingeniería:</h4>
+          <ul class="service-features">
+            <li><span>⚡</span> Renderizado en el servidor (SSR) para velocidad extrema</li>
+            <li><span>📊</span> Dashboards interactivos con visualización de datos masivos</li>
+            <li><span>🔄</span> Integración de ecosistemas de API (Restful / GraphQL)</li>
+            <li><span>🔐</span> Arquitecturas multi-inquilino (Multi-tenancy) seguras</li>
+          </ul>
+        </div>
         <div class="service-tags">
-          <span class="tag">React 18</span><span class="tag">Next.js 14</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span>
+          <span class="tag">Next.js 14</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">AWS</span>
         </div>
       </div>
     </article>
@@ -30,16 +33,19 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
       </div>
       <div class="service-content">
-        <h3>E-commerce Pro</h3>
-        <p>Creamos experiencias de compra inmersivas optimizadas para la conversión (CRO). Reducimos la fricción en el checkout para maximizar tus ventas.</p>
-        <ul class="service-features">
-          <li><span>🛒</span> Pasarelas de pago globales (Stripe/PayPal)</li>
-          <li><span>📈</span> Optimización de velocidad (Core Web Vitals)</li>
-          <li><span>📦</span> Gestión automatizada de inventarios</li>
-          <li><span>📱</span> Experiencia Mobile-First fluida</li>
-        </ul>
+        <h3>E-commerce de Alto Rendimiento</h3>
+        <p>Ingeniería aplicada a la conversión (CRO). Construimos tiendas online preparadas para soportar picos de tráfico masivos sin degradación de rendimiento.</p>
+        <div class="service-details">
+          <h4>Entregables estratégicos:</h4>
+          <ul class="service-features">
+            <li><span>🛒</span> Checkouts optimizados de un solo paso</li>
+            <li><span>📈</span> SEO Técnico avanzado para posicionamiento orgánico</li>
+            <li><span>📦</span> Sincronización de inventario omnicanal en tiempo real</li>
+            <li><span>💳</span> Implementación de pagos globales y cumplimiento PCI</li>
+          </ul>
+        </div>
         <div class="service-tags">
-          <span class="tag">Shopify</span><span class="tag">Stripe</span><span class="tag">Tailwind</span><span class="tag">Headless</span>
+          <span class="tag">Headless Commerce</span><span class="tag">Stripe Pro</span><span class="tag">Tailwind</span>
         </div>
       </div>
     </article>
@@ -49,16 +55,41 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
       </div>
       <div class="service-content">
-        <h3>Ciberseguridad Web</h3>
-        <p>Blindamos tu presencia digital con estándares de cifrado militar. Protegemos la integridad de tus datos y la privacidad de tus usuarios.</p>
-        <ul class="service-features">
-          <li><span>🛡️</span> Pruebas de penetración (Pentesting)</li>
-          <li><span>🔑</span> Protocolos de cifrado SSL/TLS avanzados</li>
-          <li><span>🚫</span> Mitigación de ataques DDoS y SQLi</li>
-          <li><span>📝</span> Auditorías de código y cumplimiento</li>
-        </ul>
+        <h3>Auditoría de Ciberseguridad</h3>
+        <p>Blindaje proactivo de activos digitales. Realizamos pruebas de estrés y análisis de vulnerabilidades para garantizar la integridad total de la información corporativa.</p>
+        <div class="service-details">
+          <h4>Protocolos de Defensa:</h4>
+          <ul class="service-features">
+            <li><span>🛡️</span> Pentesting (Pruebas de penetración de caja negra/blanca)</li>
+            <li><span>🔑</span> Gestión de identidad y acceso (IAM / OAuth 2.0)</li>
+            <li><span>🚫</span> Mitigación de inyecciones SQL y ataques XSS</li>
+            <li><span>📜</span> Auditoría de cumplimiento de privacidad de datos</li>
+          </ul>
+        </div>
         <div class="service-tags">
-          <span class="tag">SSL</span><span class="tag">JWT</span><span class="tag">OAuth 2.0</span><span class="tag">Security</span>
+          <span class="tag">Cyber-Audit</span><span class="tag">SSL/TLS</span><span class="tag">SecOps</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+      </div>
+      <div class="service-content">
+        <h3>Soporte & Evolución Digital</h3>
+        <p>Mantenimiento preventivo y correctivo de grado industrial. Aseguramos que su plataforma evolucione tecnológicamente a la par de su crecimiento.</p>
+        <div class="service-details">
+          <h4>Gestión Proactiva:</h4>
+          <ul class="service-features">
+            <li><span>🚀</span> Monitoreo de uptime 24/7 y tiempos de respuesta</li>
+            <li><span>📂</span> Respaldos automáticos geodistribuidos</li>
+            <li><span>🛠️</span> Actualizaciones críticas de seguridad sin downtime</li>
+            <li><span>📉</span> Refactorización de código para deuda técnica</li>
+          </ul>
+        </div>
+        <div class="service-tags">
+          <span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">DevOps</span>
         </div>
       </div>
     </article>
@@ -68,8 +99,8 @@
 <section id="proyectos">
   <div class="projects-header">
     <p class="section-label">Showcase</p>
-    <h2 class="section-title">Nuestros Casos de Éxito</h2>
-    <p class="section-sub">Explora una selección de proyectos donde el diseño minimalista se encuentra con una ingeniería de precisión.</p>
+    <h2 class="section-title">Ingeniería Aplicada</h2>
+    <p class="section-sub">Un vistazo a los ecosistemas digitales donde hemos fusionado estética minimalista con lógica de software robusta.</p>
   </div>
 
   <div class="projects-grid">
@@ -77,35 +108,30 @@
       <div class="project-thumb">
         <div class="mock-browser">
           <div class="mock-bar">
-            <span class="mock-dot red"></span>
-            <span class="mock-dot yellow"></span>
-            <span class="mock-dot green"></span>
-            <div class="mock-address">yormandiaz.dev</div>
+            <span class="mock-dot red"></span><span class="mock-dot yellow"></span><span class="mock-dot green"></span>
+            <div class="mock-url">secure.webzio.dev</div>
           </div>
           <div class="mock-content">
-            <div class="mock-line header-line" style="width: 40%; background: var(--blue);"></div>
-            <div class="mock-grid-visual">
-              <div class="mock-item"></div>
-              <div class="mock-item"></div>
-              <div class="mock-item"></div>
-              <div class="mock-item"></div>
+            <div class="mock-line" style="width: 40%; height: 8px; background: var(--blue); border-radius: 4px; margin-bottom: 20px;"></div>
+            <div class="mock-layout-sim">
+              <div class="sim-card"></div><div class="sim-card"></div><div class="sim-card"></div>
             </div>
-            <div class="mock-line" style="width: 80%;"></div>
+            <div class="mock-line" style="width: 80%; height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px;"></div>
           </div>
         </div>
       </div>
       <div class="project-info">
-        <div class="project-meta">
-          <span class="category">Seguridad & Dev</span>
+        <div class="project-header-meta">
+          <span class="tag-outline">Seguridad</span>
           <span class="year">2024</span>
         </div>
-        <h3>Cybersecurity Hub</h3>
-        <p>Un ecosistema digital diseñado para el análisis de amenazas. Implementa una arquitectura estática para garantizar una carga inferior a 1 segundo.</p>
+        <h3>Cybersecurity Hub Enterprise</h3>
+        <p>Plataforma de visualización de amenazas con carga asíncrona optimizada. El sistema procesa peticiones en el borde (Edge) para eliminar la latencia geográfica.</p>
         <div class="project-tech">
-          <span class="tag">Vercel</span><span class="tag">Next.js</span><span class="tag">TypeScript</span>
+          <span class="tag">React 18</span><span class="tag">Vercel Edge</span><span class="tag">Tailwind</span>
         </div>
         <a href="https://yormandiazcybersecuritydeveloper.vercel.app/" class="nav-cta" target="_blank" rel="noopener">
-          Ver Proyecto en Vivo ↗
+          Analizar Caso de Éxito ↗
         </a>
       </div>
     </article>
@@ -114,37 +140,40 @@
       <div class="project-thumb">
         <div class="mock-browser green-variant">
           <div class="mock-bar">
-            <span class="mock-dot red"></span>
-            <span class="mock-dot yellow"></span>
-            <span class="mock-dot green"></span>
-            <div class="mock-address">vidiam.scanner.app</div>
+            <span class="mock-dot red"></span><span class="mock-dot yellow"></span><span class="mock-dot green"></span>
+            <div class="mock-url">scanner.vidiam.cloud</div>
           </div>
           <div class="mock-content">
-            <div class="mock-radial-graph"></div>
-            <div class="mock-line" style="width: 60%; background: #25D366; opacity: 0.6;"></div>
-            <div class="mock-line" style="width: 90%;"></div>
+            <div class="mock-radar-sim"></div>
+            <div class="mock-line" style="width: 60%; height: 6px; background: #25D366; opacity: 0.5; margin-bottom: 15px;"></div>
+            <div class="mock-data-rows">
+              <div class="row"></div><div class="row"></div>
+            </div>
           </div>
         </div>
       </div>
       <div class="project-info">
-        <div class="project-meta">
-          <span class="category" style="color:#25D366;">Cloud Scanning</span>
+        <div class="project-header-meta">
+          <span class="tag-outline" style="border-color:#25D366; color:#25D366;">Cloud App</span>
           <span class="year">2024</span>
         </div>
-        <h3>Vidiam Scanner App</h3>
-        <p>Plataforma de monitoreo en tiempo real. Utiliza bases de datos reactivas para notificar vulnerabilidades críticas en menos de 200ms.</p>
+        <h3>Vidiam Vulnerability Scanner</h3>
+        <p>Herramienta SaaS de escaneo reactivo. Implementa WebSockets para la transmisión de logs de seguridad en tiempo real con una base de datos distribuida.</p>
         <div class="project-tech">
-          <span class="tag">Firebase</span><span class="tag">Realtime DB</span><span class="tag">Tailwind</span>
+          <span class="tag">Next.js 14</span><span class="tag">Firebase SDK</span><span class="tag">Realtime DB</span>
         </div>
         <a href="https://vidiam-scanner-x2vn.vercel.app/" class="nav-cta" target="_blank" rel="noopener">
-          Ver Proyecto en Vivo ↗
+          Analizar Caso de Éxito ↗
         </a>
       </div>
     </article>
   </div>
 
-  <div class="project-footer">
-    <p>¿Tienes un desafío técnico para nosotros?</p>
-    <a href="#contacto" class="link-arrow">Hablemos de tu próximo proyecto →</a>
+  <div class="section-footer-cta">
+    <div class="cta-box">
+      <h3>¿Listo para escalar su infraestructura?</h3>
+      <p>Transformamos desafíos técnicos en ventajas competitivas para su negocio.</p>
+      <a href="#contacto" class="btn-primary">Solicitar Consultoría Técnica →</a>
+    </div>
   </div>
 </section>
