@@ -12,4 +12,4 @@ Debes extraer los estilos inline que se usan en los proyectos
 Unificar todas las variables de color del :root.
 
 
-Persona 4: trabajando en conjunto con persona 2 
+Persona 4: trabajando en conjunto con persona 2 y 1
