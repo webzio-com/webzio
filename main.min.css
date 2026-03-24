@@ -2,55 +2,64 @@
   <div class="services-header">
     <p class="section-label">Especialidades</p>
     <h2 class="section-title">Soluciones de Ingeniería Web de Alto Impacto</h2>
-    <p class="section-sub">Transformamos ideas complejas en productos digitales de alto rendimiento, centrados en la conversión y la seguridad.</p>
+    <p class="section-sub">No solo construimos sitios; diseñamos activos digitales de alto rendimiento orientados a la escalabilidad y la seguridad bancaria.</p>
   </div>
 
   <div class="services-grid">
     <article class="service-card">
       <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
       </div>
-      <h3>SaaS & Web Apps</h3>
-      <p>Desarrollo de plataformas robustas con arquitecturas escalables, paneles de control avanzados y gestión de datos masivos.</p>
-      <ul class="service-features" style="list-style: none; margin-top: 15px; font-size: 13px; color: var(--muted);">
-        <li style="margin-bottom: 5px;">• Dashboards en tiempo real</li>
-        <li style="margin-bottom: 5px;">• Integración de APIs REST/GraphQL</li>
-        <li>• Sistemas de autenticación segura</li>
-      </ul>
-      <div class="service-tags">
-        <span class="tag">React 18</span><span class="tag">Next.js</span><span class="tag">Node.js</span>
-      </div>
-    </article>
-
-    <article class="service-card">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
-      </div>
-      <h3>E-commerce Pro</h3>
-      <p>Infraestructuras de venta online optimizadas para el SEO y la velocidad extrema, garantizando una experiencia de compra fluida.</p>
-      <ul class="service-features" style="list-style: none; margin-top: 15px; font-size: 13px; color: var(--muted);">
-        <li style="margin-bottom: 5px;">• Pasarelas de pago globales (Stripe)</li>
-        <li style="margin-bottom: 5px;">• Optimización de embudos (CRO)</li>
-        <li>• Gestión automatizada de stock</li>
-      </ul>
-      <div class="service-tags">
-        <span class="tag">Shopify</span><span class="tag">Stripe</span><span class="tag">UI/UX</span>
+      <div class="service-content">
+        <h3>SaaS & Web Apps</h3>
+        <p>Desarrollo de ecosistemas digitales complejos con arquitecturas modulares. Nos especializamos en dashboards de control y gestión de datos masivos.</p>
+        <ul class="service-features">
+          <li><span>⚡</span> Infraestructura escalable en la nube</li>
+          <li><span>📊</span> Dashboards con analítica en tiempo real</li>
+          <li><span>🔐</span> Sistemas de autenticación multi-factor</li>
+          <li><span>🔄</span> Integración continua de APIs externas</li>
+        </ul>
+        <div class="service-tags">
+          <span class="tag">React 18</span><span class="tag">Next.js 14</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span>
+        </div>
       </div>
     </article>
 
     <article class="service-card">
       <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
       </div>
-      <h3>Auditoría de Seguridad</h3>
-      <p>Blindamos tu negocio digital mediante auditorías de código, protección contra ataques y protocolos de cifrado de nivel bancario.</p>
-      <ul class="service-features" style="list-style: none; margin-top: 15px; font-size: 13px; color: var(--muted);">
-        <li style="margin-bottom: 5px;">• Pruebas de vulnerabilidad (Pentesting)</li>
-        <li style="margin-bottom: 5px;">• Cumplimiento de normativas SSL/TLS</li>
-        <li>• Mitigación de riesgos proactiva</li>
-      </ul>
-      <div class="service-tags">
-        <span class="tag">SSL</span><span class="tag">Auth0</span><span class="tag">Security</span>
+      <div class="service-content">
+        <h3>E-commerce Pro</h3>
+        <p>Creamos experiencias de compra inmersivas optimizadas para la conversión (CRO). Reducimos la fricción en el checkout para maximizar tus ventas.</p>
+        <ul class="service-features">
+          <li><span>🛒</span> Pasarelas de pago globales (Stripe/PayPal)</li>
+          <li><span>📈</span> Optimización de velocidad (Core Web Vitals)</li>
+          <li><span>📦</span> Gestión automatizada de inventarios</li>
+          <li><span>📱</span> Experiencia Mobile-First fluida</li>
+        </ul>
+        <div class="service-tags">
+          <span class="tag">Shopify</span><span class="tag">Stripe</span><span class="tag">Tailwind</span><span class="tag">Headless</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div class="service-content">
+        <h3>Ciberseguridad Web</h3>
+        <p>Blindamos tu presencia digital con estándares de cifrado militar. Protegemos la integridad de tus datos y la privacidad de tus usuarios.</p>
+        <ul class="service-features">
+          <li><span>🛡️</span> Pruebas de penetración (Pentesting)</li>
+          <li><span>🔑</span> Protocolos de cifrado SSL/TLS avanzados</li>
+          <li><span>🚫</span> Mitigación de ataques DDoS y SQLi</li>
+          <li><span>📝</span> Auditorías de código y cumplimiento</li>
+        </ul>
+        <div class="service-tags">
+          <span class="tag">SSL</span><span class="tag">JWT</span><span class="tag">OAuth 2.0</span><span class="tag">Security</span>
+        </div>
       </div>
     </article>
   </div>
@@ -59,8 +68,8 @@
 <section id="proyectos">
   <div class="projects-header">
     <p class="section-label">Showcase</p>
-    <h2 class="section-title">Ingeniería en Acción</h2>
-    <p class="section-sub">Una selección de proyectos recientes donde la estética y el rendimiento convergen.</p>
+    <h2 class="section-title">Nuestros Casos de Éxito</h2>
+    <p class="section-sub">Explora una selección de proyectos donde el diseño minimalista se encuentra con una ingeniería de precisión.</p>
   </div>
 
   <div class="projects-grid">
@@ -68,76 +77,74 @@
       <div class="project-thumb">
         <div class="mock-browser">
           <div class="mock-bar">
-            <div class="mock-dot" style="background:#ff5f57"></div>
-            <div class="mock-dot" style="background:#febc2e"></div>
-            <div class="mock-dot" style="background:#28c840"></div>
+            <span class="mock-dot red"></span>
+            <span class="mock-dot yellow"></span>
+            <span class="mock-dot green"></span>
+            <div class="mock-address">yormandiaz.dev</div>
           </div>
           <div class="mock-content">
-            <div class="mock-line" style="width: 60%; background: var(--blue); opacity: 0.5;"></div>
-            <div class="mock-line" style="width: 90%;"></div>
-            <div class="mock-line" style="width: 40%;"></div>
-            <div style="margin-top:10px; display:flex; gap:5px;">
-              <div style="width:30%; height:20px; border-radius:4px; background:var(--border);"></div>
-              <div style="width:30%; height:20px; border-radius:4px; background:var(--border);"></div>
+            <div class="mock-line header-line" style="width: 40%; background: var(--blue);"></div>
+            <div class="mock-grid-visual">
+              <div class="mock-item"></div>
+              <div class="mock-item"></div>
+              <div class="mock-item"></div>
+              <div class="mock-item"></div>
             </div>
+            <div class="mock-line" style="width: 80%;"></div>
           </div>
         </div>
       </div>
       <div class="project-info">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <span style="font-size:11px; color:var(--blue); font-weight:bold; text-transform:uppercase;">Seguridad Digital</span>
-          <span style="font-size:11px; color:var(--muted);">2024</span>
+        <div class="project-meta">
+          <span class="category">Seguridad & Dev</span>
+          <span class="year">2024</span>
         </div>
         <h3>Cybersecurity Hub</h3>
-        <p>Ecosistema integral para especialistas en ciberseguridad, diseñado para una carga ultra-rápida y navegación intuitiva.</p>
+        <p>Un ecosistema digital diseñado para el análisis de amenazas. Implementa una arquitectura estática para garantizar una carga inferior a 1 segundo.</p>
         <div class="project-tech">
-          <span class="tag">Vercel Edge</span>
-          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Vercel</span><span class="tag">Next.js</span><span class="tag">TypeScript</span>
         </div>
-        <a href="https://yormandiazcybersecuritydeveloper.vercel.app/" class="nav-cta" target="_blank" rel="noopener" style="display:block; margin-top:20px; text-align:center; text-decoration:none;">
-          Explorar Proyecto ↗
+        <a href="https://yormandiazcybersecuritydeveloper.vercel.app/" class="nav-cta" target="_blank" rel="noopener">
+          Ver Proyecto en Vivo ↗
         </a>
       </div>
     </article>
 
     <article class="project-card">
       <div class="project-thumb">
-        <div class="mock-browser" style="border-color: rgba(37, 211, 102, 0.2);">
+        <div class="mock-browser green-variant">
           <div class="mock-bar">
-            <div class="mock-dot" style="background:#ff5f57"></div>
-            <div class="mock-dot" style="background:#febc2e"></div>
-            <div class="mock-dot" style="background:#28c840"></div>
+            <span class="mock-dot red"></span>
+            <span class="mock-dot yellow"></span>
+            <span class="mock-dot green"></span>
+            <div class="mock-address">vidiam.scanner.app</div>
           </div>
           <div class="mock-content">
-            <div class="mock-line" style="width: 80%; background: #25D366; opacity: 0.5;"></div>
-            <div class="mock-line" style="width: 70%;"></div>
-            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:10px;">
-              <div style="height:40px; border-radius:4px; background:var(--border);"></div>
-              <div style="height:40px; border-radius:4px; background:var(--border);"></div>
-            </div>
+            <div class="mock-radial-graph"></div>
+            <div class="mock-line" style="width: 60%; background: #25D366; opacity: 0.6;"></div>
+            <div class="mock-line" style="width: 90%;"></div>
           </div>
         </div>
       </div>
       <div class="project-info">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <span style="font-size:11px; color:#25D366; font-weight:bold; text-transform:uppercase;">Análisis de Red</span>
-          <span style="font-size:11px; color:var(--muted);">2024</span>
+        <div class="project-meta">
+          <span class="category" style="color:#25D366;">Cloud Scanning</span>
+          <span class="year">2024</span>
         </div>
         <h3>Vidiam Scanner App</h3>
-        <p>Aplicación web de monitoreo de vulnerabilidades que procesa escaneos de red en tiempo real con alertas inmediatas.</p>
+        <p>Plataforma de monitoreo en tiempo real. Utiliza bases de datos reactivas para notificar vulnerabilidades críticas en menos de 200ms.</p>
         <div class="project-tech">
-          <span class="tag">Next.js 14</span>
-          <span class="tag">Firebase SDK</span>
+          <span class="tag">Firebase</span><span class="tag">Realtime DB</span><span class="tag">Tailwind</span>
         </div>
-        <a href="https://vidiam-scanner-x2vn.vercel.app/" class="nav-cta" target="_blank" rel="noopener" style="display:block; margin-top:20px; text-align:center; text-decoration:none;">
-          Explorar Proyecto ↗
+        <a href="https://vidiam-scanner-x2vn.vercel.app/" class="nav-cta" target="_blank" rel="noopener">
+          Ver Proyecto en Vivo ↗
         </a>
       </div>
     </article>
   </div>
 
-  <div style="margin-top: 50px; text-align: center; border-top: 1px solid var(--border); padding-top: 40px;">
-    <p style="color: var(--muted); font-size: 15px;">¿Buscas un resultado similar para tu empresa?</p>
-    <a href="#contacto" style="color: var(--blue); text-decoration: none; font-weight: 700; font-size: 18px; display: inline-block; margin-top: 10px;">Comencemos tu transformación →</a>
+  <div class="project-footer">
+    <p>¿Tienes un desafío técnico para nosotros?</p>
+    <a href="#contacto" class="link-arrow">Hablemos de tu próximo proyecto →</a>
   </div>
 </section>
