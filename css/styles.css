@@ -11,18 +11,18 @@
 
   /* --- Variables Unificadas --- */
   --blue: hsl(var(--blue-h), var(--blue-s), var(--blue-l));
-  --blue-light: hsl(var(--blue-h), var(--blue-s), 68%); /* Solo variamos la luminosidad */
-  --blue-dim: hsla(var(--blue-h), var(--blue-s), var(--blue-l), 0.12); /* Usamos el mismo azul con alfa */
+  --blue-light: hsl(var(--blue-h), var(--blue-s), 68%);
+  --blue-dim: hsla(var(--blue-h), var(--blue-s), var(--blue-l), 0.12);
 
   --night: hsl(var(--night-h), var(--night-s), var(--night-l));
-  --night2: hsl(var(--night-h), var(--night-s), 11%); /* Un poco más claro */
-  --night3: hsl(var(--night-h), var(--night-s), 15%); /* Aún más claro */
+  --night2: hsl(var(--night-h), var(--night-s), 11%);
+  --night3: hsl(var(--night-h), var(--night-s), 15%);
 
   --text: hsl(var(--blue-h), 40%, 93%);
   --muted: hsl(var(--blue-h), 25%, 54%);
   --border: hsla(var(--blue-h), var(--blue-s), 68%, 0.15);
-
 }
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 
@@ -54,6 +54,7 @@ nav {
 .nav-logo {
   display: flex; align-items: center; gap: 10px;
   text-decoration: none;
+  z-index: 101; /* Asegura que el logo quede sobre el menú móvil */
 }
 .nav-logo svg { width: 36px; height: 36px; }
 .nav-wordmark {
@@ -63,6 +64,7 @@ nav {
   letter-spacing: -0.5px;
 }
 .nav-wordmark span { color: var(--blue); }
+
 .nav-links { display: flex; gap: 32px; list-style: none; }
 .nav-links a {
   color: var(--muted); text-decoration: none;
@@ -78,6 +80,17 @@ nav {
   transition: opacity .2s;
 }
 .nav-cta:hover { opacity: .85; }
+
+/* ── BOTÓN HAMBURGUESA (Oculto en PC) ── */
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+  z-index: 101;
+}
+.mobile-toggle svg { width: 30px; height: 30px; }
 
 /* ── HERO ── */
 #hero {
@@ -167,9 +180,6 @@ h1.hero-tagline .accent { color: #e8eeff; font-weight: 400; }
 }
 .hero-wordmark-big span { color: var(--blue); }
 
-.hero-sub {
-  display: none;
-}
 .hero-actions {
   margin-top: 32px;
   display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
@@ -282,12 +292,12 @@ section {
   border: 1px solid rgba(26,111,255,0.2);
 }
 
-/* ── PROYECTOS ── */
+/* ── PROYECTOS & MOCKUPS REFACTORIZADOS ── */
 #proyectos { background: var(--night); }
 .projects-grid {
   margin-top: 60px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 24px;
 }
 .project-card {
@@ -299,29 +309,87 @@ section {
 }
 .project-card:hover { transform: translateY(-5px); border-color: rgba(26,111,255,0.35); }
 .project-thumb {
-  height: 180px;
+  height: 200px;
   display: flex; align-items: center; justify-content: center;
-  font-size: 48px;
-  position: relative; overflow: hidden;
+  position: relative; overflow: hidden; padding: 20px;
 }
-.project-thumb .mock-browser {
-  width: 85%; background: var(--night2);
-  border-radius: 8px; border: 1px solid var(--border);
-  overflow: hidden;
+.thumb-cyber { background: linear-gradient(135deg, #060d1a, #0a1930); }
+.thumb-vidiam { background: linear-gradient(135deg, #04120a, #071a0f); }
+
+.mockup-grid { position: absolute; inset: 0; background-size: 30px 30px; }
+.grid-blue { background-image: linear-gradient(rgba(26,111,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26,111,255,0.07) 1px, transparent 1px); }
+.grid-green { background-image: linear-gradient(rgba(16,200,90,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(16,200,90,0.06) 1px, transparent 1px); }
+
+.mockup-browser {
+  position: relative; z-index: 1; width: 90%;
+  border-radius: 10px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.5);
 }
-.mock-bar {
-  height: 24px; background: var(--night);
-  display: flex; align-items: center; gap: 5px;
-  padding: 0 10px;
-  border-bottom: 1px solid var(--border);
+.browser-blue { background: #0d1f3c; border: 1px solid rgba(26,111,255,0.3); }
+.browser-green { background: #071a0f; border: 1px solid rgba(16,200,90,0.25); }
+
+.mockup-header { height: 28px; display: flex; align-items: center; gap: 6px; padding: 0 12px; }
+.header-blue { background: #060f1e; border-bottom: 1px solid rgba(26,111,255,0.2); }
+.header-green { background: #040d07; border-bottom: 1px solid rgba(16,200,90,0.15); }
+
+.mock-dot { width: 8px; height: 8px; border-radius: 50%; }
+.dot-red { background: #ff5f57; }
+.dot-yellow { background: #febc2e; }
+.dot-green { background: #28c840; }
+
+.mock-urlbar {
+  flex: 1; height: 14px; border-radius: 4px; margin-left: 8px;
+  display: flex; align-items: center; padding: 0 8px;
 }
-.mock-dot { width: 6px; height: 6px; border-radius: 50%; }
-.mock-content { height: 100px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
-.mock-line { height: 8px; border-radius: 4px; background: var(--border); }
+.url-blue { background: #0d1f3c; }
+.url-green { background: #071a0f; }
+.mock-icon-lock { width: 4px; height: 4px; border-radius: 50%; margin-right: 5px; }
+.lock-blue { background: #1A6FFF; }
+.lock-green { background: #10c85a; }
+.mock-url-text { height: 5px; width: 60%; border-radius: 2px; }
+.text-blue { background: rgba(26,111,255,0.3); }
+.text-green { background: rgba(16,200,90,0.25); }
+
+.mockup-body { padding: 12px; display: flex; flex-direction: column; gap: 7px; }
+.mock-line { border-radius: 2px; }
+.line-main-blue { height: 10px; width: 50%; background: linear-gradient(90deg, #1A6FFF, #5A9FFF); border-radius: 3px; }
+.line-main-green { height: 10px; width: 55%; background: linear-gradient(90deg, #10c85a, #5de89a); border-radius: 3px; }
+.line-sub1 { height: 7px; width: 90%; background: rgba(255,255,255,0.08); }
+.line-sub2 { height: 7px; width: 70%; background: rgba(255,255,255,0.06); }
+
+.mock-buttons { display: flex; gap: 6px; margin-top: 4px; }
+.mock-btn { height: 22px; width: 80px; border-radius: 4px; }
+.btn-solid-blue { background: #1A6FFF; opacity: .8; }
+.btn-outline-blue { background: rgba(26,111,255,0.2); border: 1px solid rgba(26,111,255,0.3); }
+
+.mock-btn-large {
+  flex: 1; height: 32px; border-radius: 4px;
+  display: flex; align-items: center; justify-content: center;
+}
+.btn-green-dim { background: rgba(16,200,90,0.12); border: 1px solid rgba(16,200,90,0.2); }
+.mock-btn-inner-line { width: 60%; height: 6px; background: rgba(16,200,90,0.4); border-radius: 2px; }
+
+.mockup-badge {
+  position: absolute; right: 18px; bottom: 14px; width: 36px; height: 36px;
+  border-radius: 8px; display: flex; align-items: center; justify-content: center;
+}
+.badge-blue { background: rgba(26,111,255,0.15); border: 1px solid rgba(26,111,255,0.3); }
+.badge-green { background: rgba(16,200,90,0.1); border: 1px solid rgba(16,200,90,0.25); }
+
 .project-info { padding: 22px; }
 .project-info h3 { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .project-info p { color: var(--muted); font-size: 14px; line-height: 1.6; font-weight: 300; }
 .project-tech { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+
+.project-link {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 14px;
+  font-size: 13px; text-decoration: none; font-weight: 500; transition: color .2s;
+}
+.link-blue { color: var(--blue-light); }
+.link-green { color: #5de89a; }
+.project-link:hover { color: #fff; }
+
+.project-cta { margin-top: 40px; text-align: center; font-size: 14px; color: var(--muted); }
+.project-cta a { color: var(--blue-light); text-decoration: none; font-weight: 500; margin-left: 4px; }
 
 /* ── SOBRE MÍ ── */
 #sobre { background: var(--night2); }
@@ -455,21 +523,9 @@ footer p { font-size: 13px; color: var(--muted); }
 .footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; transition: color .2s; }
 .footer-links a:hover { color: var(--text); }
 
-/* ── RESPONSIVE ── */
-@media (max-width: 768px) {
-  nav { padding: 16px 5vw; }
-  .nav-links { display: none; }
-  section { padding: 70px 5vw; }
-  .sobre-inner,
-  .contact-inner { grid-template-columns: 1fr; gap: 40px; }
-  .sobre-avatar { max-width: 200px; }
-  .form-row { grid-template-columns: 1fr; }
-  .hero-stats { gap: 28px; }
-}
-
 /* ── WHATSAPP FLOTANTE ── */
 .wa-float {
-  position: fixed; bottom: 28px; right: 28px; z-index: 999;
+  position: fixed; bottom: 28px; right: 28px; z-index: 99;
   width: 56px; height: 56px;
   background: #25D366;
   border-radius: 50%;
@@ -504,4 +560,51 @@ footer p { font-size: 13px; color: var(--muted); }
 @keyframes waPop {
   from { opacity: 0; transform: scale(0.5); }
   to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── RESPONSIVE & MOBILE MENU (Actualizado) ── */
+@media (max-width: 768px) {
+  nav { padding: 16px 5vw; }
+  
+  /* Mostramos el botón hamburguesa */
+  .mobile-toggle { display: block; }
+  
+  /* Ocultamos el botón "Hablemos" original del nav en móviles */
+  .nav-cta { display: none; } 
+
+  /* Transformamos los links en un menú lateral deslizable */
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%; /* Empieza fuera de la pantalla */
+    width: 70vw;
+    height: 100vh;
+    background: rgba(10, 15, 30, 0.95);
+    backdrop-filter: blur(20px);
+    border-left: 1px solid var(--border);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    z-index: 100;
+  }
+  
+  /* Esta clase se añadirá con JS cuando hagan clic */
+  .nav-links.active {
+    right: 0; /* Desliza el menú hacia adentro */
+  }
+
+  .nav-links a {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  /* Ajustes generales para móviles */
+  section { padding: 70px 5vw; }
+  .sobre-inner,
+  .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+  .sobre-avatar { max-width: 200px; margin: 0 auto; }
+  .form-row { grid-template-columns: 1fr; }
+  .hero-stats { gap: 28px; }
 }
