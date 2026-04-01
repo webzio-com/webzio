@@ -46,3 +46,52 @@ El objeto IntersectionObserver estaba declarado pero no estaba ejecutando la fun
 Se implementó la iteración observer.observe(el) para que las tarjetas realmente aparezcan con la animación al hacer scroll.
 Se añadieron validaciones en el JavaScript (ej. if (!canvas) return;) para evitar que la consola 
 arroje errores si un elemento no carga correctamente en el HTML.
+
+********************************************************************
+····························5.- SEO & Optimización (01/04/2026)·····················
+
+·· 5.1 Metatags localizados ··
+Se reemplazaron todos los metatags genéricos/globales del <head> por versiones localizadas
+orientadas al mercado de Barranquilla, Colombia:
+- <title>: "Webzio" → "Webzio — Desarrollo Web & E-commerce en Barranquilla"
+- meta description: redactada con keywords locales y llamada a la acción ("Cotiza gratis")
+- meta keywords: reemplazadas por términos en español con enfoque geográfico
+- meta robots: agregado con valor "index, follow"
+
+·· 5.2 Open Graph (OG) ··
+Se completaron los atributos Open Graph para compartir en WhatsApp, Facebook y LinkedIn:
+- Agregado: og:site_name, og:image:width (1200), og:image:height (630), og:image:alt
+- Actualizados: og:title y og:description a textos localizados
+
+·· 5.3 Twitter Card ··
+- Agregados: twitter:url y twitter:image:alt
+- Actualizados: twitter:title y twitter:description a versión localizada
+
+·· 5.4 Favicon ··
+Se añadieron tres links de favicon que faltaban:
+- <link rel="icon"> estándar
+- <link rel="icon" sizes="32x32">
+- <link rel="apple-touch-icon" sizes="180x180">
+- <meta name="theme-color" content="#060d1a">
+
+·· 5.5 Performance de fuentes ··
+Se agregaron dos <link rel="preconnect"> a fonts.googleapis.com y fonts.gstatic.com
+para reducir la latencia de carga de tipografías.
+
+·· 5.6 JSON-LD Schema (LocalBusiness) ··
+Se implementó un bloque <script type="application/ld+json"> con el schema LocalBusiness
+de Schema.org, incluyendo: nombre, descripción, URL, logo, teléfono, email, dirección postal
+(Barranquilla, Atlántico, CO), coordenadas geográficas, área de servicio, horarios y precio.
+
+·· 5.7 Optimización jerarquía H1 ··
+El H1 anterior no contenía ningún keyword SEO relevante.
+- Antes:  "Tu negocio merece una web que trabaje por ti."
+- Después: "Desarrollo web en Barranquilla que trabaja para tu negocio."
+Ahora el H1 está alineado con el <title> e incluye el keyword principal "desarrollo web Barranquilla".
+
+·· 5.8 .gitignore ··
+Se creó el archivo .gitignore para excluir del repositorio:
+- main/    (carpeta de backup local)
+- docs/    (documentación interna)
+- .DS_Store
+- *.zip
