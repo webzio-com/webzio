@@ -1,0 +1,7 @@
+# Carpetas locales / backups
+main-data/
+docs/
+main.zip
+# Sistema
+.DS_Store
+*.zip
