@@ -1,0 +1,14 @@
+# Configuración de Dependabot para Webzio
+version: 2
+updates:
+  # Revisa actualizaciones de las acciones de GitHub (si usas alguna)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Revisa actualizaciones de paquetes de JavaScript (si llegas a usar un package.json)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
