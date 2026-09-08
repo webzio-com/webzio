@@ -58,6 +58,7 @@ nav {
 }
 .nav-logo svg { width: 36px; height: 36px; }
 .nav-wordmark {
+  color: #fff;
   font-family: 'Syne', sans-serif;
   font-weight: 800;
   font-size: 22px;
