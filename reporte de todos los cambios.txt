@@ -35,6 +35,14 @@ CAMBIOS REALIZADOS (Actualización reciente):
 
 6. Nuevo Pie de Página / Footer Profesional (index.html, styles.css):
    - Se diseñó un nuevo footer completo con distribución en "grid" (columnas).
-   - Incluye el branding (Logo y propuesta de valor corta), enlaces rápidos, vías de contacto directo y una sección de íconos sociales modernos (Instagram, X, TikTok, LinkedIn) con efectos *hover* dinámicos.
+   - Incluye el branding (Logo y propuesta de valor corta), enlaces rápidos, vías de contacto directo.
+   - En la sección de redes sociales, se eliminaron X (Twitter) y LinkedIn, dejando únicamente las redes activas de la empresa: **Instagram, TikTok y Threads** (esta última vinculada correctamente a `@webzio.lat`).
    - Cuenta con un sub-footer para los legales (Términos y Privacidad).
-   - ¿Para qué sirve?: Un footer robusto transmite autoridad, mejora el SEO interno (por los enlaces) y le da una vía rápida a los usuarios al final de la página para contactar a la empresa o revisar sus redes sociales sin tener que volver arriba.
+   - ¿Para qué sirve?: Un footer robusto transmite autoridad, mejora el SEO interno (por los enlaces) y centraliza el tráfico hacia las redes sociales donde realmente hay presencia activa de la marca.
+
+7. Creación de Páginas Legales Formales (terminos.html, privacidad.html, styles.css, index.html):
+   - Se crearon dos archivos independientes: `terminos.html` (Términos y Condiciones) y `privacidad.html` (Políticas de Privacidad).
+   - Se redactaron cláusulas formales y 100% profesionales adaptadas a una agencia de software (propiedad intelectual, pagos, confidencialidad, manejo de datos).
+   - Se añadió un diseño dedicado (`.legal-page`, `.legal-container`) en `styles.css` para que la lectura sea cómoda, manteniendo el modo oscuro y el menú de navegación para regresar al inicio.
+   - En el pie de página de `index.html`, se enrutaron los enlaces para que apunten a estas nuevas páginas.
+   - ¿Para qué sirve?: Protege legalmente a Webzio, transmite total confianza a clientes corporativos al mostrar protocolos serios de ciberseguridad y manejo de propiedad intelectual.
