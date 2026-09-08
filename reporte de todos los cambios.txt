@@ -1,48 +1,16 @@
-Persona 2 (Líneas 65 a 350):
+REPORTE DE CAMBIOS
+--------------------------------------------------
+Responsable: Jhon Lucian
 
-Misión: Arquitectura CSS Core.
+CAMBIOS REALIZADOS (Actualización reciente):
 
-Tareas: 
+1. Sección "Quiénes somos" (index.html):
+   - Se eliminó la referencia física "nacida en Barranquilla" y "negocios colombianos".
+   - Se actualizó el texto para definir a Webzio como "una agencia digital de alcance global".
+   - ¿Para qué sirve?: Para proyectar una imagen internacional, moderna y profesional, demostrando que la empresa no está limitada a una sola región geográfica y atiende a clientes en cualquier parte del mundo.
 
-Limpiar los estilos globales.
-
-Debes extraer los estilos inline que se usan en los proyectos 
-(mockups) y convertirlos en clases CSS reutilizables para que Persona 4 solo tenga que aplicarlas. 
-
-Unificar todas las variables de color del :root.
-
-********************************************************************
-····························1.- Arquitectura de Carpetas························
-
-Se desmanteló el archivo "monolito" (index.html) que contenía código mezclado, aplicando 
-el principio de Separación de Responsabilidades. La nueva estructura escalable es la siguiente:
-.
-├── assets/          
-│   ├── img/         (Imágenes estáticas, logos, fotos de proyectos)
-│   └── icons/       (Archivos SVG extraídos del HTML)
-├── css/             
-│   └── styles.css   (Toda la capa de presentación, UI y animaciones)
-├── js/              
-│   └── main.js      (Lógica del negocio, animaciones de canvas y DOM)
-└── index.html       (Exclusivamente estructura semántica limpia)
-
-··················2.- Limpieza de Código y Estándares (Clean Code)················
-
-Eliminación de Código Muerto: Se borró el archivo main.min.css que no cumplía ninguna función (principio YAGNI).
-Erradicación de Estilos en Línea: Se eliminaron todas las etiquetas style="..." incrustadas en el 
-HTML de la sección "Proyectos". En su lugar, se crearon clases CSS reutilizables y descriptivas 
-(ej. .mockup-browser, .header-blue), reduciendo el peso del HTML y facilitando el mantenimiento futuro.
-
-··············3.- Diseño Responsivo y Experiencia de Usuario (UX)··················
-
-Mobile-First: Se detectó que la web no estaba optimizada para dispositivos móviles.
-Menú Hamburguesa: Se implementó una interfaz de navegación lateral nativa para celulares. 
-Se ocultaron los enlaces en pantallas pequeñas, se añadió el botón toggle (hamburguesa) en el HTML.
-los estilos de transición en el CSS y los "event listeners" en JavaScript para abrir y cerrar el menú fluidamente.
-
-·················4.- Depuración y Corrección de Errores (Debugging)················
-Fix en Scroll Reveal: Se detectó y corrigió un bug en el código original de la empresa.
-El objeto IntersectionObserver estaba declarado pero no estaba ejecutando la función de observar los elementos del DOM. 
-Se implementó la iteración observer.observe(el) para que las tarjetas realmente aparezcan con la animación al hacer scroll.
-Se añadieron validaciones en el JavaScript (ej. if (!canvas) return;) para evitar que la consola 
-arroje errores si un elemento no carga correctamente en el HTML.
+2. Sección "Contacto" (index.html):
+   - Se reemplazó el ítem de "Ubicación" (que apuntaba a Barranquilla) por un ítem de "Atención".
+   - Se actualizó el texto para indicar disponibilidad "Disponible 24/7".
+   - Se cambió el icono SVG de un 'pin de ubicación' por un 'reloj'.
+   - ¿Para qué sirve?: Para eliminar la connotación de oficina física, alinearse con el modelo de negocio nativo digital y transmitirle a los clientes confianza de que cuentan con soporte constante.
