@@ -132,3 +132,78 @@ if (menuBtn && navLinks) {
     });
   });
 }
+
+// ── TEAM MODAL LOGIC ──
+const teamModal = document.getElementById('team-modal');
+const modalClose = document.getElementById('team-modal-close');
+const modalImg = document.getElementById('modal-img');
+const modalSvgFallback = document.getElementById('modal-svg-fallback');
+const modalName = document.getElementById('modal-name');
+const modalRole = document.getElementById('modal-role');
+const modalBio = document.getElementById('modal-bio');
+const modalTech = document.getElementById('modal-tech');
+const teamCards = document.querySelectorAll('.team-card-interactive');
+
+if (teamModal && teamCards) {
+  teamCards.forEach(card => {
+    card.addEventListener('click', (e) => {
+      // Ignorar clicks si provienen del enlace de LinkedIn (para que puedan navegar a LinkedIn sin abrir el modal a la fuerza o dejarlos hacer ambas)
+      if (e.target.closest('.team-social')) return;
+
+      const name = card.getAttribute('data-name');
+      const role = card.getAttribute('data-role');
+      const bio = card.getAttribute('data-bio');
+      const img = card.getAttribute('data-img');
+      const techStr = card.getAttribute('data-tech');
+
+      modalName.textContent = name;
+      modalRole.textContent = role;
+      modalBio.textContent = bio;
+
+      // Render image or fallback
+      if (img && !img.includes('placeholder')) {
+        modalImg.src = img;
+        modalImg.style.display = 'block';
+        modalSvgFallback.style.display = 'none';
+      } else {
+        modalImg.style.display = 'none';
+        modalSvgFallback.style.display = 'block';
+      }
+
+      // Render tags
+      modalTech.innerHTML = '';
+      if (techStr) {
+        techStr.split(',').forEach(tech => {
+          const span = document.createElement('span');
+          span.className = 'modal-tech-tag';
+          span.textContent = tech.trim();
+          modalTech.appendChild(span);
+        });
+      }
+
+      teamModal.classList.add('active');
+    });
+  });
+
+  // Zoom foto
+  const modalPhotoContainer = document.querySelector('.team-modal-photo');
+  modalPhotoContainer.addEventListener('click', () => {
+    modalPhotoContainer.classList.toggle('enlarged');
+  });
+
+  // Cerrar modal
+  const closeModal = () => {
+    teamModal.classList.remove('active');
+    modalPhotoContainer.classList.remove('enlarged'); // reset zoom
+  };
+  
+  modalClose.addEventListener('click', closeModal);
+  teamModal.addEventListener('click', (e) => {
+    if (e.target === teamModal) closeModal(); // Click en el overlay
+  });
+  
+  // Cerrar con Escape
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+  });
+}

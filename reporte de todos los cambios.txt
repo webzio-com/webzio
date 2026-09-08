@@ -26,3 +26,15 @@ CAMBIOS REALIZADOS (Actualización reciente):
    - Se integró un tercer proyecto al portafolio de la página principal.
    - Se creó una nueva paleta de color "Cyan" en los estilos (`styles.css`) adaptada para la estética de salud/odontología.
    - ¿Para qué sirve?: Amplía el portafolio demostrando versatilidad en la agencia (sitios web del sector salud) y atrae a clínicas u odontólogos que vean el excelente trabajo previo.
+
+5. Modal Interactivo de Perfiles (index.html, styles.css, main.js):
+   - Se prepararon todas las tarjetas del equipo (`team-card-interactive`) con atributos de datos (`data-name`, `data-role`, `data-img`, `data-tech`, etc.).
+   - Cuando un visitante hace clic en la tarjeta de cualquier miembro, se abre un modal con efecto glassmorphism.
+   - Este modal muestra la foto en tamaño grande, una biografía detallada y unas "píldoras" (tags) tecnológicas increíbles y modernas que representan sus fortalezas. Se incluyó un efecto "zoom" al hacer clic en la foto dentro del modal.
+   - ¿Para qué sirve?: Facilita que si los demás suben su foto (simplemente reemplazando los archivos en la carpeta `img/`), todo funcione automáticamente. Además, brinda un nivel de interacción visual muy alto (UI/UX avanzado), dándole más protagonismo a cada experto de la empresa de forma sorpresiva y atractiva.
+
+6. Nuevo Pie de Página / Footer Profesional (index.html, styles.css):
+   - Se diseñó un nuevo footer completo con distribución en "grid" (columnas).
+   - Incluye el branding (Logo y propuesta de valor corta), enlaces rápidos, vías de contacto directo y una sección de íconos sociales modernos (Instagram, X, TikTok, LinkedIn) con efectos *hover* dinámicos.
+   - Cuenta con un sub-footer para los legales (Términos y Privacidad).
+   - ¿Para qué sirve?: Un footer robusto transmite autoridad, mejora el SEO interno (por los enlaces) y le da una vía rápida a los usuarios al final de la página para contactar a la empresa o revisar sus redes sociales sin tener que volver arriba.
