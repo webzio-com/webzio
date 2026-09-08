@@ -1,0 +1,13 @@
+/* ── TERMINOS Y CONDICIONES ── */
+.legal-page { padding: 120px 6vw 60px; min-height: 80vh; background: var(--night); }
+.legal-container { max-width: 800px; margin: 0 auto; background: var(--night2); padding: 40px; border-radius: 20px; border: 1px solid var(--border); box-shadow: 0 20px 40px rgba(0,0,0,0.5); }
+.legal-container h1 { font-family: 'Syne', sans-serif; font-size: 32px; margin-bottom: 24px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+.legal-container h2 { font-family: 'Syne', sans-serif; font-size: 22px; margin: 32px 0 16px; color: var(--blue-light); }
+.legal-container p, .legal-container ul, .legal-container li { font-family: 'DM Sans', sans-serif; font-size: 15px; line-height: 1.8; color: var(--muted); margin-bottom: 16px; }
+.legal-container ul { padding-left: 20px; }
+.legal-container strong { color: var(--text); }
+@media (max-width: 600px) {
+  .legal-container { padding: 24px; }
+  .legal-container h1 { font-size: 26px; }
+}
+
