@@ -14,3 +14,15 @@ CAMBIOS REALIZADOS (Actualización reciente):
    - Se actualizó el texto para indicar disponibilidad "Disponible 24/7".
    - Se cambió el icono SVG de un 'pin de ubicación' por un 'reloj'.
    - ¿Para qué sirve?: Para eliminar la connotación de oficina física, alinearse con el modelo de negocio nativo digital y transmitirle a los clientes confianza de que cuentan con soporte constante.
+
+3. Nueva Sección "Equipo" (index.html):
+   - Se agregó la nueva sección "El talento detrás de Webzio", ubicándola justo antes de "Contacto".
+   - Se diseñaron 5 tarjetas de perfiles (team-card) utilizando SVGs de perfil y LinkedIn (sin emojis, manteniendo la estética profesional).
+   - Tú (Jhon Lucian) fuiste configurado como el "Director de Tecnología", y los otros 4 quedaron con roles clave (UX/UI, Frontend, Backend, SEO).
+   - Se agregó el enlace de "Equipo" en el menú de navegación superior.
+   - ¿Para qué sirve?: Humaniza la marca, genera confianza con los clientes al ver rostros/perfiles detrás del trabajo, sin perder el enfoque de "agencia" ni arriesgar fuga de clientes hacia portafolios sueltos.
+
+4. Nuevo Proyecto "Dr. Rafael Barros" (index.html):
+   - Se integró un tercer proyecto al portafolio de la página principal.
+   - Se creó una nueva paleta de color "Cyan" en los estilos (`styles.css`) adaptada para la estética de salud/odontología.
+   - ¿Para qué sirve?: Amplía el portafolio demostrando versatilidad en la agencia (sitios web del sector salud) y atrae a clínicas u odontólogos que vean el excelente trabajo previo.

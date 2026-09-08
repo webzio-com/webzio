@@ -386,6 +386,18 @@ section {
 }
 .link-blue { color: var(--blue-light); }
 .link-green { color: #5de89a; }
+.link-cyan { color: #5dd5eb; }
+
+/* Variantes Cyan para el proyecto de odontología */
+.thumb-cyan { background: linear-gradient(135deg, #02141c, #072533); }
+.grid-cyan { background-image: linear-gradient(rgba(13,186,225,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(13,186,225,0.06) 1px, transparent 1px); }
+.browser-cyan { background: #0b1f2b; border: 1px solid rgba(13,186,225,0.25); }
+.header-cyan { background: #06131c; border-bottom: 1px solid rgba(13,186,225,0.15); }
+.url-cyan { background: #0b1f2b; }
+.lock-cyan { background: #0dbae1; }
+.text-cyan { background: rgba(13,186,225,0.25); }
+.line-main-cyan { height: 10px; width: 55%; background: linear-gradient(90deg, #0dbae1, #5dd5eb); border-radius: 3px; }
+.badge-cyan { background: rgba(13,186,225,0.1); border: 1px solid rgba(13,186,225,0.25); }
 .project-link:hover { color: #fff; }
 
 .project-cta { margin-top: 40px; text-align: center; font-size: 14px; color: var(--muted); }
@@ -435,6 +447,40 @@ section {
   border: 1px solid var(--border);
   font-size: 13px; color: var(--text); font-weight: 500;
 }
+
+/* ── EQUIPO ── */
+#equipo { background: var(--night2); }
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+.team-card {
+  background: var(--night3);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  transition: transform .3s, border-color .3s;
+}
+.team-card:hover { transform: translateY(-5px); border-color: rgba(26,111,255,0.35); }
+.team-photo {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: var(--night);
+  border: 1px solid var(--border);
+  margin: 0 auto 16px;
+  display: flex; align-items: center; justify-content: center;
+}
+.team-photo svg { width: 40px; height: 40px; stroke: var(--muted); stroke-width: 1.5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.team-info h3 { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.team-info p.team-role { color: var(--blue-light); font-size: 13px; font-weight: 500; margin-bottom: 8px; }
+.team-info p.team-bio { color: var(--muted); font-size: 14px; line-height: 1.5; font-weight: 300; margin-bottom: 16px; }
+.team-social { display: inline-flex; }
+.team-social a { color: var(--muted); transition: color .2s; }
+.team-social a:hover { color: #fff; }
+.team-social svg { width: 20px; height: 20px; fill: currentColor; }
 
 /* ── CONTACTO ── */
 #contacto { background: var(--night); }
